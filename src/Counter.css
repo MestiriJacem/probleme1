@@ -1,0 +1,78 @@
+/* Conteneur principal du compteur */
+/* Centré verticalement et horizontalement sur la page */
+.counter-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh; /* Prend toute la hauteur de la fenêtre */
+  gap: 2rem; /* Espacement entre la valeur et les boutons */
+}
+
+/* Affichage de la valeur du compteur */
+.counter-value {
+  font-size: 4rem; /* Grande taille pour bien voir la valeur */
+  font-weight: bold;
+  color: #333;
+  min-width: 100px;
+  text-align: center;
+}
+
+/* Conteneur des boutons */
+.counter-buttons {
+  display: flex;
+  gap: 1rem; /* Espacement entre les deux boutons */
+  align-items: center;
+}
+
+/* Style des boutons */
+.counter-button {
+  width: 60px;
+  height: 60px;
+  font-size: 2rem;
+  font-weight: bold;
+  border: 2px solid #646cff;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  color: #646cff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Effet au survol */
+.counter-button:hover:not(:disabled) {
+  background-color: #646cff;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Style du bouton désactivé */
+.counter-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: #ccc;
+  color: #ccc;
+}
+
+/* Style spécifique pour le bouton de décrémentation */
+.decrement-button {
+  border-color: #ff6464;
+  color: #ff6464;
+}
+
+.decrement-button:hover:not(:disabled) {
+  background-color: #ff6464;
+  color: white;
+}
+
+/* Style spécifique pour le bouton d'incrémentation */
+.increment-button {
+  border-color: #64ff64;
+  color: #64ff64;
+}
+
+.increment-button:hover:not(:disabled) {
+  background-color: #64ff64;
+  color: white;
+}
+
